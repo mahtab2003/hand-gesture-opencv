@@ -1,0 +1,30 @@
+{
+    "camera": {
+        "index": 0,
+        "width": 640,
+        "height": 480,
+        "window_name": "Stellar Control",
+        "pinned_position": [
+            0,
+            0
+        ]
+    },
+    "physics": {
+        "frame_margin": 0.2,
+        "smoothing_alpha": 0.5,
+        "sensitivity_exponent": 1.5,
+        "speed_gain": 20.0,
+        "min_move_threshold": 2.0
+    },
+    "gestures": {
+        "pinch_threshold": 0.05,
+        "zoom_sensitivity": 0.1,
+        "cooldown_duration": 0.5,
+        "click_stability_threshold": 0.02
+    },
+    "ui": {
+        "show_hud": true,
+        "show_trails": true,
+        "show_skeleton": true
+    }
+}
